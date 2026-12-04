@@ -15,7 +15,7 @@
         <type>動詞</type>
         <kanji>キャンセルします</kanji>
         <kana>キャンセルします</kana>
-        <pureKana>きゃんせるします</pureKana>
+        <pureKana>キャンセルします</pureKana>
         <chinese>取消</chinese>
         <note>Ⅲ</note>
     </item>
@@ -51,7 +51,7 @@
         <type>名詞</type>
         <kanji>キャンプ</kanji>
         <kana>キャンプ</kana>
-        <pureKana>きゃんぷ</pureKana>
+        <pureKana>キャンプ</pureKana>
         <chinese>露營、帳篷</chinese>
         <note></note>
     </item>
@@ -150,7 +150,7 @@
         <type>conversation</type>
         <kanji>コース</kanji>
         <kana>コース</kana>
-        <pureKana>こーす</pureKana>
+        <pureKana>コース</pureKana>
         <chinese>路線</chinese>
         <note>会話</note>
     </item>
@@ -159,7 +159,7 @@
         <type>conversation</type>
         <kanji>スタート</kanji>
         <kana>スタート</kana>
-        <pureKana>すたーと</pureKana>
+        <pureKana>スタート</pureKana>
         <chinese>出發、開始</chinese>
         <note>会話</note>
     </item>
